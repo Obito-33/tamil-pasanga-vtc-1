@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAMIL PASANGA VTC</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <section id="welcome" class="welcome">
+    <div class="welcome-shade"></div>
+    <div class="welcome-content">
+      <p class="eyebrow">WELCOME TO</p>
+      <h1>TAMIL PASANGA VTC</h1>
+      <p class="gold">AI CINEMATIC VIDEOS</p>
+      <button id="enterBtn" class="primary">ENTER WEBSITE</button>
+    </div>
+  </section>
+
+  <main id="site" hidden>
+    <header class="topbar">
+      <div class="brand">TAMIL PASANGA VTC</div>
+      <div class="top-actions">
+        <div class="music-box">
+          <button id="musicBtn" aria-label="Play or pause music">▶</button>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.5" aria-label="Music volume">
+        </div>
+        <button id="adminOpen" class="small-btn">ADMIN LOGIN</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">TAMIL PASANGA VTC PRESENTS</p>
+      <h1>WELCOME TO OUR<br><span>CINEMATIC WORLD</span></h1>
+      <p>AI VIDEOS • TRUCKS • BROTHERHOOD</p>
+    </section>
+
+    <section class="gallery-section">
+      <h2>AI VIDEOS</h2>
+      <p class="sub">Our cinematic creations</p>
+      <div id="gallery" class="gallery"></div>
+      <p id="emptyMessage" class="sub">AI videos will appear here.</p>
+    </section>
+
+    <footer>
+      <p>CONTACT US: <a href="tel:9361800671">9361800671</a></p>
+      <h2>TAMIL PASANGA VTC</h2>
+      <p>BROTHERHOOD FOREVER ❤️</p>
+    </footer>
+  </main>
+
+  <div id="loginModal" class="modal" hidden>
+    <div class="modal-card">
+      <button class="close" id="loginClose" aria-label="Close">×</button>
+      <h2>ADMIN LOGIN</h2>
+      <label>Username</label>
+      <input id="username" autocomplete="username" placeholder="Username">
+      <label>Password</label>
+      <input id="password" type="password" autocomplete="current-password" placeholder="Password">
+      <button id="loginBtn" class="primary full">LOGIN</button>
+      <p id="loginMessage" class="message"></p>
+    </div>
+  </div>
+
+  <div id="adminPanel" class="modal" hidden>
+    <div class="modal-card admin-card">
+      <button class="close" id="adminClose" aria-label="Close">×</button>
+      <h2>ADMIN DASHBOARD</h2>
+      <p class="sub">Upload videos. Every video title will be TAMIL PASANGA VTC AI.</p>
+      <input id="videoFile" type="file" accept="video/mp4,video/webm,video/quicktime">
+      <button id="uploadBtn" class="primary full">UPLOAD VIDEO</button>
+      <p id="uploadMessage" class="message"></p>
+      <hr>
+      <h3>UPLOADED VIDEOS</h3>
+      <div id="adminList"></div>
+      <button id="logoutBtn" class="small-btn">LOG OUT</button>
+    </div>
+  </div>
+
+  <div id="videoModal" class="modal" hidden>
+    <div class="video-modal-card">
+      <button class="close video-close" id="videoClose" aria-label="Close">×</button>
+      <video id="bigVideo" controls playsinline></video>
+      <div class="video-actions">
+        <strong>TAMIL PASANGA VTC AI</strong>
+        <a id="downloadLink" class="small-btn" download>DOWNLOAD</a>
+      </div>
+    </div>
+  </div>
+
+  <audio id="music" src="assets/theme.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
